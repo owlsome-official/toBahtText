@@ -1,6 +1,6 @@
 module example
 
-go 1.27.4
+go 1.27.5
 
 require github.com/owlsome-official/toBahtText v0.1.8
 
